@@ -1,4 +1,6 @@
 Not really a wiki page; I'm just transpiling some code without access to an editor
+
+```
 using System.Collections;
 
 public class MersenneTwister {
@@ -57,3 +59,4 @@ public class MersenneTwister {
   private int bitMultiply(int a, int b) {
   }
 }
+```
